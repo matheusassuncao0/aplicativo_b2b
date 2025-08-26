@@ -1,0 +1,38 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  background-color: #f8f9fa;
+  /* Um cinza bem claro, como na imagem */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #495057;
+  /* Cor do texto principal */
+}
+
+/* Container principal para centralizar o conteúdo */
+.container {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Título principal */
+h1 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #343a40;
+  /* Cor do título, um pouco mais escura */
+  margin-bottom: 16px;
+}
+
+/* Parágrafos de texto */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
